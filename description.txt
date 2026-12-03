@@ -1,0 +1,3 @@
+what is git 
+git is a version control software system it is a open source distributed software used to handle project of scale
+very small to very large scale.
