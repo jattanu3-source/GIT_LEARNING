@@ -3,4 +3,7 @@
 3. GIT STATUS- GIT STATUS IS A COMMAND USED TO  CHECK THE CURRENT STATUS OF FILES IN A GIT REPOSITORY
 4. GIT ADD- GIT ADD STATUS SHOWS COMMAND USED TO ADD NEW OR MODIFIED FILES TO THE SHAGING AREA BEFORE COMMITTING THEM.
 5. GIT COMMIT - GIT COMMIT IS A COMMAND USED TO SAVE STAGE CHANGES PERMANENTLY IN THE GIT REPOSITORY WITH A MESSAGE
+6. GIT CHECKOUT- git checkout is a Git command used to switch from one branch to another or restore a previous version of a file.
+7. GIT PUSH- git push is a Git command used to upload local commits to a remote repository (GitHub).
+8. GIT RESTORE- git restore is a Git command used to discard changes in files and restore them to their previous state.
 
